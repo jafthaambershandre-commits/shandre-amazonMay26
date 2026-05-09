@@ -1,0 +1,83 @@
+export const products = [
+  {
+    id: 1,
+    name: "Laptop",
+    image:
+      "https://images-eu.ssl-images-amazon.com/images/I/61xBewyDZfL._AC_UL165_SR165,165_.jpg",
+    price: 999,
+    rating: 5,
+    category: "electronics",
+  },
+  {
+    id: 2,
+    name: "Cellphone",
+    image: "https://m.media-amazon.com/images/I/517+DULmVDL._AC_UL320_.jpg",
+    price: 699,
+    rating: 4,
+    category: "fashion",
+  },
+  {
+    id: 3,
+    name: "Headphones",
+    image: "https://m.media-amazon.com/images/I/71Fe59nUQOL._AC_UL320_.jpg",
+    price: 199,
+    rating: 4,
+    category: "fashion",
+  },
+  {
+    id: 4,
+    name: "Watch",
+    image: "https://m.media-amazon.com/images/I/71WByym6xWL._AC_UL320_.jpg",
+    price: 299,
+    rating: 5,
+    category: "fashion",
+  },
+  {
+    id: 5,
+    name: "Gaming Mouse",
+    image: "https://m.media-amazon.com/images/I/41goHxfgp6L._AC_UL320_.jpg",
+    price: 499,
+    rating: 4,
+    category: "electronics",
+  },
+  {
+    id: 6,
+    name: "Gift",
+    image: "https://m.media-amazon.com/images/I/71J85lWK9HL._AC._SR360,460.jpg",
+    price: 199,
+    rating: 2,
+    category: "beauty",
+  },
+  {
+    id: 7,
+    name: "Flame diffuser",
+    image: "https://m.media-amazon.com/images/I/41hWDvRhQFL._AC._SR360,460.jpg",
+    price: 599,
+    rating: 4,
+    category: "beauty",
+  },
+  {
+    id: 8,
+    name: "Kettle",
+    image: "https://images-eu.ssl-images-amazon.com/images/G/53/RBSxFELA/2025/Homepage/AppliancesBeauty_Cat_C._SY116_CB789840663_.jpg",
+    price: 499,
+    rating: 5,
+    category: "electronics",
+  },
+  {
+    id: 9,
+    name: "Red Bull Energy drinks",
+    image: "https://m.media-amazon.com/images/I/71CcziN+93L._AC_UL320_.jpg",
+    price: 699,
+    rating: 3,
+    category: "home",
+  },
+  {
+    id: 10,
+    name: "Shatter Me",
+    image: "https://m.media-amazon.com/images/I/51C1maJHIKL._AC_SR480,440_.jpg",
+    price: 999,
+    rating: 5,
+    category: "home"
+  }
+];
